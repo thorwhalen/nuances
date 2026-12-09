@@ -1,0 +1,42 @@
+title: "<the nuance, as a short phrase>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One idea per discussion. Did you search the existing discussions first? If your idea is an instance of one, comment there instead. Examples must be generic and invented: no real people, places, companies or private material. Research goes in comments, linked from "See also". See CONTRIBUTING.md.
+  - type: textarea
+    id: statement
+    attributes:
+      label: Statement
+      description: Two or three sentences, naming the established terms in the fields that study it.
+    validations:
+      required: true
+  - type: textarea
+    id: spectrum
+    attributes:
+      label: The spectrum
+      description: The ends, each with a generic example, and any points between that matter.
+      value: |
+        - One end:
+        - The other end:
+    validations:
+      required: true
+  - type: textarea
+    id: when
+    attributes:
+      label: When each end wins
+      description: The conditions for each end, and the two or three variables that set the dial.
+      value: |
+        - Toward one end when
+        - Toward the other end when
+        - How to set the dial:
+    validations:
+      required: true
+  - type: textarea
+    id: see-also
+    attributes:
+      label: See also
+      description: Research comments on this discussion, and related nuances. Fill in the comment links after posting them.
+      value: |
+        - Research:
+        - Related nuances:
