@@ -10,8 +10,8 @@ This repository collects those patterns. For each one it records the spectrum, t
 
 | Nuance | The dial runs between |
 |---|---|
-| [The automation–monitoring dial](https://github.com/thorwhalen/nuances/discussions) | an agent that does the step, and an agent that only scores the step a person did |
-| [Loose before tight](https://github.com/thorwhalen/nuances/discussions) | keeping every part provisional until the whole fits, and finishing one part before starting the next |
+| [The automation–monitoring dial](https://github.com/thorwhalen/nuances/discussions/1) | an agent that does the step, and an agent that only scores the step a person did |
+| [Loose before tight](https://github.com/thorwhalen/nuances/discussions/2) | keeping every part provisional until the whole fits, and finishing one part before starting the next |
 
 ## How a nuance is written
 
