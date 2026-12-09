@@ -24,7 +24,7 @@ One idea per discussion. The body is short and holds four things:
 
 Research, sources and long detail go in **comments** on the discussion, one theme per comment, each with numbered references in Vancouver style ([1], [2], …) and a REFERENCES section with links. The body links to each research comment, so a reader can stop after the body and still have the point.
 
-Examples are generic and invented: a form field, a bookshelf, a report. Nothing here is drawn from a particular organisation or person.
+Examples are generic and invented: a form field, a bookshelf, a report. No example here is drawn from a particular organisation or person.
 
 ## Contributing
 
@@ -32,4 +32,4 @@ Comments, counter-evidence and new nuances are welcome. Read [CONTRIBUTING.md](C
 
 ## License
 
-Text in this repository and its discussions is shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Text in this repository and its discussions is shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (see [LICENSE](LICENSE)). Quotations and other cited material remain under their owners' rights.

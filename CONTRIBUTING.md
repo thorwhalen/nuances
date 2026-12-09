@@ -15,19 +15,20 @@ Search the [existing discussions](https://github.com/thorwhalen/nuances/discussi
 Keep the body short enough to read on a phone in two minutes. Use this shape (the discussion form pre-fills it):
 
 ```markdown
-**Statement.** Two or three sentences. Name the established terms in the fields that study it.
+### Statement
+Two or three sentences. Name the established terms in the fields that study it.
 
-**The spectrum.**
+### The spectrum
 - One end: what it looks like, in a generic example.
 - The other end: the same.
 - Points between, if they matter.
 
-**When each end wins.**
+### When each end wins
 - Toward one end when …
 - Toward the other end when …
 - How to set the dial: the two or three variables that decide it.
 
-**See also.**
+### See also
 - Research: [comment title](link to the comment), one line per research comment.
 - Related nuances: [title](link).
 ```
@@ -49,3 +50,7 @@ Keep the body short enough to read on a phone in two minutes. Use this shape (th
 ## Linking
 
 Link related discussions both ways. When a comment on one nuance turns out to be its own idea, open the new discussion, link it from the comment, and add it to both "See also" lists. Keep the table in the README in step when a nuance is added.
+
+## Licence
+
+By posting a discussion or a comment here, you license your contribution under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), the licence of this repository. Keep quotations short and attributed.
