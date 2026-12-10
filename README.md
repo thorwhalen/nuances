@@ -13,6 +13,7 @@ This repository collects those patterns. For each one it records the spectrum, t
 | [The automation–monitoring dial](https://github.com/thorwhalen/nuances/discussions/1) | an agent that does the step, and an agent that only scores the step a person did |
 | [Loose before tight](https://github.com/thorwhalen/nuances/discussions/2) | keeping every part provisional until the whole fits, and finishing one part before starting the next |
 | [When a spec says two things “match”: which relation is it?](https://github.com/thorwhalen/nuances/discussions/3) | a crisp equivalence a plain function can check, and a graded or non-transitive match that needs a scored judgement |
+| [Validation is a role, not a form: who checks, what the check returns, how checks combine](https://github.com/thorwhalen/nuances/discussions/4) | a rule or lookup returning yes/no, and a model or person returning graded, multi-part verdicts that a composite of validators combines |
 
 ## How a nuance is written
 
